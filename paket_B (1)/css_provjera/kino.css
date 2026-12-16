@@ -9,7 +9,7 @@ header {
     background-color: #1d3557;
     color: white;
     text-align: center;
-    /*1. Tekst u nasolvu i podnaslovu nisu u sredini, treba ići text-align center, a ne middle*/
+    /*1. POPRAVAK Tekst u nasolvu i podnaslovu nisu u sredini, treba ići text-align center, a ne middle*/
 
 }
 
@@ -19,7 +19,7 @@ h1 {
     letter-spacing: 2px;
 }
 
-/*2. klasa podnaslov nije imala točkicu ispred imena*/
+/*2. POPRAVAK klasa podnaslov nije imala točkicu ispred imena*/
 
 .podnaslov {
     color: #f4d35e;
@@ -27,49 +27,71 @@ h1 {
 }
 
 nav {
-    /*3. Nedostajao je # smbol kod boje pozadine izbornika*/
+    /*3. POPRAVAK Nedostajao je # smbol kod boje pozadine izbornika*/
     background-color: #457b9d;
     color: white;
     text-align: center;
 }
 
-nav  a {/*4. ispred a nebi smio biti znak >*/
+nav  a {/*4. POPRAVAK ispred a nebi smio biti znak >*/
     
     color: white;
     font-weight: bold;
     text-decoration: none;
 }
 
-#obavijest {/*5. Obavijest treba imati # simbol ispred imena zato što je ID odnosno jedinstveni element na stranici*/
+#obavijest {/*5. POPRAVAK Obavijest treba imati # simbol ispred imena zato što je ID odnosno jedinstveni element na stranici*/
     background-color: #ffe8a3;
     border: 2px solid #e9b949;
     text-align: center;
     font-weight: bold;
 }
 
-h2, h3 {/*6. Između h2 i h3 nedostajao je zarez, sa zarezom znamo da se radi o više elemenata u jednoj klasi*/
+h2, h3 {/*6. POPRAVAK Nedostajao je zarez između h2 i h3*/
     font-family: Georgia, serif;
-    color: #1d3557;
+    color: #1d3556;
 }
 
-.termin {/*7. Ime klase termin bilo je krivo napisano stoga ju program nije prihvatio*/
+.termin {/*7. POPRAVAK Ime klase termin bilo je krivo napisano stoga ju program nije prihvatio*/
     color: #6c757d;
     font-style: italic;
 }
 
 .rasprodano {
-    color: #adb5bd; /*8. Nedostajao je simbol ; iza imena boje, stoga program nije odobrio klasu*/
+    color: #adb5bd; /*8. POPRAVAK Nedostajao je simbol ; iza imena boje, stoga program nije odobrio klasu*/
     text-decoration: line-through;
 }
 
-a[target="_blank"] {/*9. Ispred blank je nedostajao simbol _ ovako program ne zna da mislimo na link koji se otvara u novoj stranici te neodobrava klasu*/
+a[target="_blank"] {/*9. POPRAVAK Ispred blank je nedostajao simbol _ ovako program ne zna da mislimo na link koji se otvara u novoj stranici te neodobrava klasu*/
     color: #e76f51;
     font-weight: bold;
 }
 
 footer {
     background-color: #1d3557; 
-    color: white; /*10. Color je bio napisan kao colour koji se koristi u britanskom engleskom, međutim Visual Studio prihvaća samo naredbe na američkom engleskom*/
+    color: white; /*10. POPRAVAK Color je bio napisan kao colour koji se koristi u britanskom engleskom, međutim Visual Studio prihvaća samo naredbe na američkom engleskom*/
     font-size: 14px;
     text-align: center;
 }
+
+section {
+    font-size: 10px;
+}
+
+#raspored h3{
+    color:#e76f51;
+}
+
+#rapored h2{
+    color: #e76f51;
+}
+
+#clanstvo h2 {
+    color: #e76f51;
+}
+
+#kontakt a{
+    color:#f4d35e;
+    text-decoration: none;
+}
+
